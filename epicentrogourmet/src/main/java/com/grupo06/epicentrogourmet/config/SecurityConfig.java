@@ -99,6 +99,9 @@ public class SecurityConfig {
                                 "/login",
                                 "/registro/**",
                                 "/festivales/**",
+                                "/swagger-ui.html",
+                                "/swagger-ui/**",
+                                "/v3/api-docs/**",
                                 "/css/**",
                                 "/js/**",
                                 "/images/**"
